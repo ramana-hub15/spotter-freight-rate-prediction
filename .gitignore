@@ -1,0 +1,42 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Original assessment datasets & confidential assessment materials (never commit)
+data/
+train-test.csv
+train_test.csv
+validation.csv
+validation-predictions-template.csv
+validation_predictions_template.csv
+december-chart-inputs.csv
+december_chart_inputs.csv
+freight-rate-ml-assessment-1-.pdf
+Freight_Rate_ML_Assessment.pdf
+score.py
+
+# Large trained binaries & temporary outputs
+artifacts/
+outputs/
+reports/
+*.joblib
+*.pkl
+
+# Credentials & environment secrets
+.env
+.env.*
+*.key
+*.pem
+*.token
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
